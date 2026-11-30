@@ -1,0 +1,6 @@
+{
+  "name": "Ironclad Harbor",
+  "description": "A 2D top-down naval arcade defense game where you pilot an armored gunboat through escalating waves of raiders, ramming ironclads, and mortar barges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
